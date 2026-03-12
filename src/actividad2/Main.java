@@ -23,6 +23,7 @@ public class Main {
 		auto2.avanzar();
 		
 		System.out.println(auto1.mostrarDatos());;
+		System.out.println(auto2.mostrarDatos());;
 
 
 	}
